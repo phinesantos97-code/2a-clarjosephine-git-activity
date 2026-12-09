@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(214, 212, 212);
+}
+
+h1 {
+    color:brown;
+    font-size: large;
+}
+li {
+    color:blueviolet;
+    font-size: large;
+}
+table,
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+.author{
+    width: 120px;
+}
+.
